@@ -15,7 +15,6 @@ https://github.com/XJINE/Unity_SceneEditUtilities.git?path=Assets/Packages/Scene
 `SceneEditUtility` class provides the following functions.
 
 ```csharp
-public static Vector3 WorldToSceneViewPoint(Vector3 position)
 public static void DisablePickingAll(bool includeInactive = true)
 public static void EnablePickingAll(bool includeInactive = true)
 public static void DisablePickingByType<T>(bool includeInactive = true) where T : Component
